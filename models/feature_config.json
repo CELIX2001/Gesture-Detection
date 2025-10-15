@@ -1,0 +1,28 @@
+{
+  "normalize_by_hand_size": true,
+  "use_wrist_reference": true,
+  "compute_distances": true,
+  "compute_angles": true,
+  "distance_pairs": [
+    [0, 4],
+    [0, 8],
+    [0, 12],
+    [0, 16],
+    [0, 20],
+    [4, 8],
+    [8, 12],
+    [12, 16],
+    [16, 20]
+  ],
+  "angle_joints": [
+    [0, 1, 2],
+    [0, 5, 6],
+    [0, 9, 10],
+    [0, 13, 14],
+    [0, 17, 18]
+  ],
+  "finger_tip_distances": true,
+  "palm_center_distances": true
+}
+
+

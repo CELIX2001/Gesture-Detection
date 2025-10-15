@@ -1,0 +1,38 @@
+{
+  "classes": [
+    {
+      "id": 0,
+      "name": "none",
+      "description": "No hand detected"
+    },
+    {
+      "id": 1,
+      "name": "open_palm",
+      "description": "Open palm gesture"
+    },
+    {
+      "id": 2,
+      "name": "fist",
+      "description": "Closed fist"
+    },
+    {
+      "id": 3,
+      "name": "thumbs_up",
+      "description": "Thumbs up gesture"
+    },
+    {
+      "id": 4,
+      "name": "peace",
+      "description": "Peace sign (V)"
+    },
+    {
+      "id": 5,
+      "name": "okay",
+      "description": "OK sign"
+    }
+  ],
+  "num_classes": 6,
+  "class_names": ["none", "open_palm", "fist", "thumbs_up", "peace", "okay"]
+}
+
+
